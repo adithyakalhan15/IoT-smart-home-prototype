@@ -15,3 +15,6 @@ The project demonstrates end-to-end IoT development, including sensor integratio
 * Live device and sensor status updates
 * Modular support for additional sensors and actuators
 * Basic smart home automation functions
+
+### The Dashboard
+https://github.com/adithyakalhan15/IoT_Dashboard
