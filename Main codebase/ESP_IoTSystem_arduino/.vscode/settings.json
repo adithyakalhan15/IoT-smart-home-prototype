@@ -1,0 +1,6 @@
+{
+    "C_Cpp.errorSquiggles": "disabled",
+    "stm32-for-vscode.openOCDPath": false,
+    "stm32-for-vscode.makePath": false,
+    "idf.pythonInstallPath": "C:\\Users\\adith\\.espressif\\tools\\idf-python\\3.11.2\\python.exe"
+}
